@@ -1,0 +1,35 @@
+# Build results
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Visual Studio
+.vs/
+*.sln.DotSettings
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.DotSettings.user
+
+# NuGet
+.nuget/
+packages/
+*.nupkg
+*.snupkg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local environment
+.env
+.env.local
